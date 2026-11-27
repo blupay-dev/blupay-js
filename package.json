@@ -1,0 +1,12 @@
+{
+  "name": "blupay-node",
+  "version": "0.1.0",
+  "description": "Server-side BluPay REST API client",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "exports": { ".": "./src/index.js" },
+  "files": ["src", "examples", "CHANGELOG.md"],
+  "license": "MIT",
+  "repository": "https://github.com/stagpunk/blupay-js",
+  "scripts": { "test": "node --test" }
+}
