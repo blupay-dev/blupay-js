@@ -11,16 +11,3 @@
   "repository": "https://github.com/blupay-dev/blupay-js",
   "scripts": { "test": "node --test" }
 }
-{
-  "name": "blupay-node",
-  "version": "0.1.1",
-  "description": "Server-side BluPay REST API client",
-  "type": "module",
-  "engines": { "node": ">=20" },
-  "exports": { ".": "./src/index.js" },
-  "files": ["src", "examples", "CHANGELOG.md"],
-  "license": "MIT",
-  "homepage": "https://blupay.me/",
-  "repository": "https://github.com/blupay-dev/blupay-js",
-  "scripts": { "test": "node --test" }
-}
