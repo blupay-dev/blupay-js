@@ -4,10 +4,10 @@ Version **0.1.1**. Requires Node.js 20+. Uses BluPay's public v1 API at `https:/
 
 ## Install
 
-Install the tagged release from GitHub:
+Install version 0.1.1 from npm.
 
 ```sh
-npm install git+https://github.com/blupay-dev/blupay-js.git#v0.1.1
+npm install blupay-node@0.1.1
 ```
 
 With the 0.1.1 source directory unpacked alongside your project:
