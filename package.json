@@ -7,6 +7,7 @@
   "exports": { ".": "./src/index.js" },
   "files": ["src", "examples", "CHANGELOG.md"],
   "license": "MIT",
+  "homepage": "https://blupay.me/",
   "repository": "https://github.com/blupay-dev/blupay-js",
   "scripts": { "test": "node --test" }
 }
