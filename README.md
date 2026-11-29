@@ -1,18 +1,18 @@
 # BluPay SDK for Node.js
 
-Version **0.1.1**. Requires Node.js 20+. Uses BluPay's public v1 API at `https://blupay.me/api`.
+Version **0.1.2**. Requires Node.js 20+. Uses BluPay's public v1 API at `https://blupay.me/api`.
 
 [BluPay website](https://blupay.me/)
 
 ## Install
 
-Install version 0.1.1 from npm.
+Install version 0.1.2 from npm.
 
 ```sh
-npm install blupay-node@0.1.1
+npm install blupay-node@0.1.2
 ```
 
-With the 0.1.1 source directory unpacked alongside your project:
+With the 0.1.2 source directory unpacked alongside your project:
 
 ```sh
 npm install ./blupay-js
